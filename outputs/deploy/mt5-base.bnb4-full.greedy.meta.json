@@ -1,0 +1,31 @@
+{
+ "system": "mt5-base",
+ "repository": "Davlan/mT5_base_yoruba_adr",
+ "revision": "9a6c4a7ba523ea0c6f6e5acc67592b454204e384",
+ "kind": "bnb4-full",
+ "sentences": 3330,
+ "sample_seed": null,
+ "max_length": 512,
+ "batch_size": 16,
+ "storage": {
+  "kind": "bnb4-full",
+  "linear_layers": {
+   "bitsandbytes.nn.modules.Linear4bit": 216,
+   "torch.nn.modules.linear.Linear": 1
+  },
+  "weight_dtypes": {
+   "torch.uint8": 216,
+   "torch.float16": 1
+  },
+  "size_mb": 867.531264,
+  "size_measure": "memory footprint of parameters and buffers"
+ },
+ "generation_seconds": 1671.1987829208374,
+ "device": "Tesla T4",
+ "cpu_threads": 2,
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6",
+ "python": "3.13.16",
+ "finished_utc": "2026-11-16T09:29:17Z",
+ "bitsandbytes": "0.50.2"
+}

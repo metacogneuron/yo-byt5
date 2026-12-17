@@ -40,6 +40,18 @@ Yo-ByT5 and mT5-base are quantized with round-to-nearest (RTN) at 8, 6, 4, 3 and
 
 The quantization runs need a GPU and `pip install -e ".[generate]"`. The tests run with `PYTHONPATH=. python tests/test_quantize.py`.
 
+## 4-bit storage
+
+Yo-ByT5 and mT5-base are also loaded with bitsandbytes NF4, with every linear layer of the encoder and decoder blocks stored in 4 bits (`yobyt5/deploy.py`). These runs need a GPU and `pip install bitsandbytes`.
+
+| Paper | Command | Written to |
+|---|---|---|
+| 4-bit outputs | `python scripts/deploy_eval.py --yad YAD` | `outputs/deploy/` |
+| Size and fidelity against full precision | `python scripts/analyze_deploy.py --yad YAD` | `results/deploy/` |
+| Speed and GPU memory | `python scripts/measure_speed.py --yad YAD --published outputs` | `results/speed/` |
+
+The tests run with `PYTHONPATH=. python tests/test_deploy.py`.
+
 ## Generating outputs
 
 ```bash

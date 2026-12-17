@@ -1,0 +1,31 @@
+{
+ "system": "yo-byt5",
+ "repository": "lazymonster/yobyt5-restoration",
+ "revision": "48504c80a3dff2d66a6dde83a271e38fa984f11f",
+ "kind": "bnb4-full",
+ "sentences": 3330,
+ "sample_seed": null,
+ "max_length": 1024,
+ "batch_size": 8,
+ "storage": {
+  "kind": "bnb4-full",
+  "linear_layers": {
+   "bitsandbytes.nn.modules.Linear4bit": 128,
+   "torch.nn.modules.linear.Linear": 1
+  },
+  "weight_dtypes": {
+   "torch.uint8": 128,
+   "torch.float16": 1
+  },
+  "size_mb": 151.599104,
+  "size_measure": "memory footprint of parameters and buffers"
+ },
+ "generation_seconds": 2708.1246242523193,
+ "device": "Tesla T4",
+ "cpu_threads": 2,
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6",
+ "python": "3.13.16",
+ "finished_utc": "2026-11-16T09:46:31Z",
+ "bitsandbytes": "0.50.2"
+}
