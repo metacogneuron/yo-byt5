@@ -1,0 +1,44 @@
+{
+  "yo-byt5": {
+    "total": 299.63776,
+    "tables": 1.130496,
+    "blocks": 298.450944,
+    "encoder_layers": 12,
+    "decoder_layers": 4
+  },
+  "mt5-base": {
+    "total": 582.40128,
+    "tables": 384.172032,
+    "blocks": 198.180864,
+    "encoder_layers": 12,
+    "decoder_layers": 12
+  },
+  "omowe-t5-all-und": {
+    "total": 76.93248,
+    "tables": 32.8704,
+    "blocks": 44.040192,
+    "encoder_layers": 8,
+    "decoder_layers": 8
+  },
+  "omowe-t5-menyo": {
+    "total": 76.93248,
+    "tables": 32.8704,
+    "blocks": 44.040192,
+    "encoder_layers": 8,
+    "decoder_layers": 8
+  },
+  "byt5-small-menyo": {
+    "total": 299.63776,
+    "tables": 1.130496,
+    "blocks": 298.450944,
+    "encoder_layers": 12,
+    "decoder_layers": 4
+  },
+  "mt5-small-menyo": {
+    "total": 300.176768,
+    "tables": 256.114688,
+    "blocks": 44.040192,
+    "encoder_layers": 8,
+    "decoder_layers": 8
+  }
+}
