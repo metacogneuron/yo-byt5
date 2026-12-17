@@ -21,9 +21,12 @@ All scores use the YAD test set (3,330 sentences) with greedy decoding. The scor
 | Intervals of the Yo-ByT5 and mT5-base differences | `python scripts/bootstrap.py --yad YAD` | `results/bootstrap.json` |
 | Error typology figure | `python scripts/make_figures.py` (after `score.py`) | `figures/error-typology.pdf` |
 | Weights in vocabulary tables and blocks | `python scripts/count_weights.py` | `results/weights.json` |
+| Scores after repair by alignment | `python scripts/repair_by_alignment.py --yad YAD` | `results/repair.json` |
 | Overlap of the training data with YAD dev and test | `python scripts/check_contamination.py --train train_diac_restore.csv --yad YAD` | printed |
 
 BTCR (Base-Text Corruption Rate) is the share of sentences whose output, with all diacritics removed, differs from the input. AWR (Altered Word Rate) is the number of text-altering words (lexical substitutions, deletions and insertions) per 100 reference words.
+
+Repair by alignment copies each input word into the output unless the aligned output word has the same letters, so the repaired text always keeps the base text of the input.
 
 `scripts/repair_yad.py` writes a copy of a YAD reference file with the underdot encoding corrected, for inspection or reuse.
 
