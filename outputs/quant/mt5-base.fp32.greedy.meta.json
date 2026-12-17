@@ -1,0 +1,32 @@
+{
+ "system": "mt5-base",
+ "repository": "Davlan/mT5_base_yoruba_adr",
+ "revision": "9a6c4a7ba523ea0c6f6e5acc67592b454204e384",
+ "split": "test",
+ "sentences": 3330,
+ "max_length": 512,
+ "batch_size": 16,
+ "quantization": {
+  "setting": "fp32",
+  "layers": [],
+  "parameters": 582401280,
+  "quantized_parameters": 0,
+  "size_mb": 2329.60512,
+  "fp32_size_mb": 2329.60512
+ },
+ "quantization_seconds": 0.0056934356689453125,
+ "generation_seconds": 801.4972989559174,
+ "equal_to_published": 3330,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6",
+ "python": "3.13.16",
+ "code_sha256": {
+  "yobyt5/quantize.py": "5bd62ba55d3329242e8d6f117565b3f34f9c3beab6336f54da9e244e8819f903",
+  "yobyt5/generation.py": "6155d68ee2bf3b4d3ff9e6ab7bb64bed86f7e00275279c4b322c10b3b516cb54",
+  "yobyt5/data.py": "9ab88e8d47af97b6d2aee65d27e8ead2b9b7008426a494e41d2f693a542a0e48",
+  "yobyt5/metrics.py": "4aba817eb950a14fd6510a92b7714735f9975900a2b1da015f47c84cf0e24c50",
+  "scripts/quantize_eval.py": "77117b9a671d9a14e5d992db6f136b76038b13477afbe5f1ab9c0bbf127a4d15"
+ },
+ "finished_utc": "2026-11-10T11:47:42Z"
+}

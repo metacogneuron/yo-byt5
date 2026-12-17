@@ -1,0 +1,1704 @@
+{
+ "system": "yo-byt5",
+ "repository": "lazymonster/yobyt5-restoration",
+ "revision": "48504c80a3dff2d66a6dde83a271e38fa984f11f",
+ "split": "test",
+ "sentences": 3330,
+ "max_length": 1024,
+ "batch_size": 8,
+ "calibration": {
+  "file": "menyo_train.json",
+  "seed": 0,
+  "lines": [
+   19,
+   237,
+   555,
+   648,
+   678,
+   1037,
+   1048,
+   1149,
+   1226,
+   1335,
+   1339,
+   1493,
+   1517,
+   1524,
+   1551,
+   1576,
+   1641,
+   1672,
+   1818,
+   2104,
+   2201,
+   2355,
+   2363,
+   2413,
+   2486,
+   2529,
+   3091,
+   3138,
+   3181,
+   3209,
+   3408,
+   3429,
+   3657,
+   3711,
+   3988,
+   4045,
+   4075,
+   4183,
+   4321,
+   4339,
+   4346,
+   4594,
+   4696,
+   4791,
+   4835,
+   4848,
+   5017,
+   5048,
+   5161,
+   5261,
+   5275,
+   5324,
+   5409,
+   5490,
+   5532,
+   5539,
+   5878,
+   5948,
+   6428,
+   6433,
+   6533,
+   6658,
+   6758,
+   7014,
+   7237,
+   7377,
+   7414,
+   7463,
+   7860,
+   7933,
+   7934,
+   7941,
+   8087,
+   8142,
+   8212,
+   8394,
+   8448,
+   8502,
+   8667,
+   8675,
+   8720,
+   8851,
+   8978,
+   8983,
+   9022,
+   9091,
+   9095,
+   9115,
+   9157,
+   9178,
+   9297,
+   9425,
+   9558,
+   9685,
+   9755,
+   9897,
+   9989,
+   10010,
+   10136,
+   10153,
+   10167,
+   10259,
+   10373,
+   10625,
+   10893,
+   11086,
+   11260,
+   11338,
+   11346,
+   11597,
+   11668,
+   11693,
+   11695,
+   11716,
+   11777,
+   11939,
+   12120,
+   12129,
+   12559,
+   12588,
+   12594,
+   13031,
+   13053,
+   13269,
+   13296,
+   13359,
+   13362,
+   13389
+  ],
+  "tokens": 11672
+ },
+ "quantization": {
+  "setting": "gptq4",
+  "layers": [
+   {
+    "name": "encoder.block.0.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18323217411832082,
+    "output_error": 6.787895587670409e-05,
+    "output_error_rtn": 0.0046936553818207345
+   },
+   {
+    "name": "encoder.block.0.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18128140643550536,
+    "output_error": 9.083433200286841e-05,
+    "output_error_rtn": 0.006095502449217843
+   },
+   {
+    "name": "encoder.block.0.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18534707864268865,
+    "output_error": 5.919518143590009e-05,
+    "output_error_rtn": 0.004468509327052244
+   },
+   {
+    "name": "encoder.block.0.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.18809458225858738,
+    "output_error": 0.0013737987294723801,
+    "output_error_rtn": 0.006879581078453543
+   },
+   {
+    "name": "encoder.block.0.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.18688149166778828,
+    "output_error": 0.00011432328537907761,
+    "output_error_rtn": 0.002757399134648105
+   },
+   {
+    "name": "encoder.block.0.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.18770875880790888,
+    "output_error": 0.00020547850988349137,
+    "output_error_rtn": 0.004926836796264179
+   },
+   {
+    "name": "encoder.block.0.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.22488883749499508,
+    "output_error": 0.00286672468897289,
+    "output_error_rtn": 0.013082109059687142
+   },
+   {
+    "name": "encoder.block.1.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1951559551550244,
+    "output_error": 0.0010615221219191832,
+    "output_error_rtn": 0.006663664518739924
+   },
+   {
+    "name": "encoder.block.1.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19447182086568024,
+    "output_error": 0.0010603910131673363,
+    "output_error_rtn": 0.006765184372032763
+   },
+   {
+    "name": "encoder.block.1.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19439425094144946,
+    "output_error": 0.0009969541663695034,
+    "output_error_rtn": 0.00628212360425322
+   },
+   {
+    "name": "encoder.block.1.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.15637450081133722,
+    "output_error": 0.0025903613888801674,
+    "output_error_rtn": 0.006914912494496858
+   },
+   {
+    "name": "encoder.block.1.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.18817338465092368,
+    "output_error": 0.0009984911539029596,
+    "output_error_rtn": 0.005318500259978257
+   },
+   {
+    "name": "encoder.block.1.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.18887147971870724,
+    "output_error": 0.0013577568675974768,
+    "output_error_rtn": 0.007281864807650988
+   },
+   {
+    "name": "encoder.block.1.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.21821535825846677,
+    "output_error": 0.0035544720868887036,
+    "output_error_rtn": 0.012984768581214083
+   },
+   {
+    "name": "encoder.block.2.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18560523948877833,
+    "output_error": 0.003082743800237826,
+    "output_error_rtn": 0.011545485733078627
+   },
+   {
+    "name": "encoder.block.2.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18925497311764977,
+    "output_error": 0.003132985663395724,
+    "output_error_rtn": 0.011672991924021825
+   },
+   {
+    "name": "encoder.block.2.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.181736062532808,
+    "output_error": 0.0026920297088924563,
+    "output_error_rtn": 0.010092364595094607
+   },
+   {
+    "name": "encoder.block.2.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.14911279002889227,
+    "output_error": 0.003598222598689218,
+    "output_error_rtn": 0.007995841613552204
+   },
+   {
+    "name": "encoder.block.2.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17812728538845463,
+    "output_error": 0.0021425653216999322,
+    "output_error_rtn": 0.007637129683211239
+   },
+   {
+    "name": "encoder.block.2.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17957900489758746,
+    "output_error": 0.0031664742826028026,
+    "output_error_rtn": 0.0112545435245009
+   },
+   {
+    "name": "encoder.block.2.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.21051395100998602,
+    "output_error": 0.005210106793912438,
+    "output_error_rtn": 0.016707092441572376
+   },
+   {
+    "name": "encoder.block.3.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17835308592842555,
+    "output_error": 0.0031094565479512955,
+    "output_error_rtn": 0.010322159907912416
+   },
+   {
+    "name": "encoder.block.3.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18061085259750373,
+    "output_error": 0.003281889350616327,
+    "output_error_rtn": 0.011032988858392628
+   },
+   {
+    "name": "encoder.block.3.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17370347445199824,
+    "output_error": 0.003681386297553069,
+    "output_error_rtn": 0.012265955348993047
+   },
+   {
+    "name": "encoder.block.3.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.1530059526692881,
+    "output_error": 0.0032618980899592953,
+    "output_error_rtn": 0.007648721754857761
+   },
+   {
+    "name": "encoder.block.3.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.1739697684114302,
+    "output_error": 0.0028267830921312326,
+    "output_error_rtn": 0.008961736361885618
+   },
+   {
+    "name": "encoder.block.3.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17464849813493094,
+    "output_error": 0.004089624972515504,
+    "output_error_rtn": 0.013011597679376628
+   },
+   {
+    "name": "encoder.block.3.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.21070442729290131,
+    "output_error": 0.005268727923947616,
+    "output_error_rtn": 0.016526330994089476
+   },
+   {
+    "name": "encoder.block.4.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17552746973759104,
+    "output_error": 0.0037043066278775513,
+    "output_error_rtn": 0.011641031009888699
+   },
+   {
+    "name": "encoder.block.4.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19236890125721037,
+    "output_error": 0.004519219668925509,
+    "output_error_rtn": 0.014416679777372052
+   },
+   {
+    "name": "encoder.block.4.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1709644336831333,
+    "output_error": 0.003810118834048146,
+    "output_error_rtn": 0.011762433298470931
+   },
+   {
+    "name": "encoder.block.4.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.14252840812345222,
+    "output_error": 0.004033175408584627,
+    "output_error_rtn": 0.008648018880326944
+   },
+   {
+    "name": "encoder.block.4.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.16995082006429263,
+    "output_error": 0.002978893098129175,
+    "output_error_rtn": 0.009399313803603959
+   },
+   {
+    "name": "encoder.block.4.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17085310700466597,
+    "output_error": 0.004168655272266299,
+    "output_error_rtn": 0.013280190845476445
+   },
+   {
+    "name": "encoder.block.4.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.2092364371779213,
+    "output_error": 0.006334048303437917,
+    "output_error_rtn": 0.015959193732395977
+   },
+   {
+    "name": "encoder.block.5.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17694439446177748,
+    "output_error": 0.003069998618314748,
+    "output_error_rtn": 0.009722013624042892
+   },
+   {
+    "name": "encoder.block.5.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.20915240656130107,
+    "output_error": 0.00432318039133038,
+    "output_error_rtn": 0.013556933903870588
+   },
+   {
+    "name": "encoder.block.5.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17080046417839628,
+    "output_error": 0.003138380913410943,
+    "output_error_rtn": 0.009876524415089212
+   },
+   {
+    "name": "encoder.block.5.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.14699012435894732,
+    "output_error": 0.004226216249894079,
+    "output_error_rtn": 0.009404861909490535
+   },
+   {
+    "name": "encoder.block.5.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17048669237799627,
+    "output_error": 0.0027608030919408916,
+    "output_error_rtn": 0.009438957035045423
+   },
+   {
+    "name": "encoder.block.5.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17131166127002567,
+    "output_error": 0.0037806820389953955,
+    "output_error_rtn": 0.012923205964308852
+   },
+   {
+    "name": "encoder.block.5.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.20442043100336965,
+    "output_error": 0.004943274805860752,
+    "output_error_rtn": 0.015156105529143106
+   },
+   {
+    "name": "encoder.block.6.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17218212085650958,
+    "output_error": 0.002659601015271482,
+    "output_error_rtn": 0.008515889990780661
+   },
+   {
+    "name": "encoder.block.6.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18632470535543313,
+    "output_error": 0.003430846734861845,
+    "output_error_rtn": 0.011018362724091565
+   },
+   {
+    "name": "encoder.block.6.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.16814883293481417,
+    "output_error": 0.0029245782347853,
+    "output_error_rtn": 0.009489217188156944
+   },
+   {
+    "name": "encoder.block.6.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.15128581842941116,
+    "output_error": 0.002989165466954319,
+    "output_error_rtn": 0.007320491996595648
+   },
+   {
+    "name": "encoder.block.6.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17153149690638644,
+    "output_error": 0.0024927639974459768,
+    "output_error_rtn": 0.00913754051134969
+   },
+   {
+    "name": "encoder.block.6.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17028873452647175,
+    "output_error": 0.0032505473566953377,
+    "output_error_rtn": 0.011941450431210117
+   },
+   {
+    "name": "encoder.block.6.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.32899018812785114,
+    "output_error": 0.0005337160419336762,
+    "output_error_rtn": 0.008890107718959138
+   },
+   {
+    "name": "encoder.block.7.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17990051753898512,
+    "output_error": 0.0023217786092137004,
+    "output_error_rtn": 0.008084199237357302
+   },
+   {
+    "name": "encoder.block.7.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19716004511568405,
+    "output_error": 0.0032521130204707835,
+    "output_error_rtn": 0.011084921749171046
+   },
+   {
+    "name": "encoder.block.7.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17244138606051326,
+    "output_error": 0.002526585201262306,
+    "output_error_rtn": 0.008759045890064269
+   },
+   {
+    "name": "encoder.block.7.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.1565044070607525,
+    "output_error": 0.003798671673672203,
+    "output_error_rtn": 0.010238482654966706
+   },
+   {
+    "name": "encoder.block.7.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17176492412947272,
+    "output_error": 0.002513465633743472,
+    "output_error_rtn": 0.009847179691966627
+   },
+   {
+    "name": "encoder.block.7.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17051428097710714,
+    "output_error": 0.0030644747531009815,
+    "output_error_rtn": 0.01200733010668844
+   },
+   {
+    "name": "encoder.block.7.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.2076540507664182,
+    "output_error": 0.004313066896482365,
+    "output_error_rtn": 0.013291919706544105
+   },
+   {
+    "name": "encoder.block.8.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17413694719755365,
+    "output_error": 0.002146193683514737,
+    "output_error_rtn": 0.008350334762181399
+   },
+   {
+    "name": "encoder.block.8.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17856317373711944,
+    "output_error": 0.002714821644394374,
+    "output_error_rtn": 0.010819821310710225
+   },
+   {
+    "name": "encoder.block.8.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.16954764208109757,
+    "output_error": 0.003471496717070963,
+    "output_error_rtn": 0.013542774176765525
+   },
+   {
+    "name": "encoder.block.8.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.1692434223571196,
+    "output_error": 0.003047145875989349,
+    "output_error_rtn": 0.008354527959016044
+   },
+   {
+    "name": "encoder.block.8.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17150245109786025,
+    "output_error": 0.0024675375443807086,
+    "output_error_rtn": 0.010728447707839938
+   },
+   {
+    "name": "encoder.block.8.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.169749350142246,
+    "output_error": 0.003247397197929765,
+    "output_error_rtn": 0.014026528514059524
+   },
+   {
+    "name": "encoder.block.8.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.22323207817089175,
+    "output_error": 0.005088272607129538,
+    "output_error_rtn": 0.015780600386490356
+   },
+   {
+    "name": "encoder.block.9.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1786031756860785,
+    "output_error": 0.0018353585056004736,
+    "output_error_rtn": 0.007035398896083179
+   },
+   {
+    "name": "encoder.block.9.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18204170726592872,
+    "output_error": 0.0032209756848214635,
+    "output_error_rtn": 0.012755419192914856
+   },
+   {
+    "name": "encoder.block.9.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.16971158125216904,
+    "output_error": 0.003154388645022252,
+    "output_error_rtn": 0.012641527323688307
+   },
+   {
+    "name": "encoder.block.9.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.14824841108401798,
+    "output_error": 0.002274040853997251,
+    "output_error_rtn": 0.006803031412311456
+   },
+   {
+    "name": "encoder.block.9.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17182237202290745,
+    "output_error": 0.002265002998476572,
+    "output_error_rtn": 0.009965891708845166
+   },
+   {
+    "name": "encoder.block.9.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.16997098076634992,
+    "output_error": 0.002903101140446451,
+    "output_error_rtn": 0.012964384588530983
+   },
+   {
+    "name": "encoder.block.9.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.22527070402779062,
+    "output_error": 0.002331601290928129,
+    "output_error_rtn": 0.009493897190097796
+   },
+   {
+    "name": "encoder.block.10.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1780002488316575,
+    "output_error": 0.0018587507976266869,
+    "output_error_rtn": 0.00795203784602432
+   },
+   {
+    "name": "encoder.block.10.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1883574999877947,
+    "output_error": 0.002438527228099385,
+    "output_error_rtn": 0.010209118968297837
+   },
+   {
+    "name": "encoder.block.10.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1711242393642263,
+    "output_error": 0.0028545202631912294,
+    "output_error_rtn": 0.012162022730179082
+   },
+   {
+    "name": "encoder.block.10.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.1559856999875163,
+    "output_error": 0.003817645086097267,
+    "output_error_rtn": 0.010834981167810181
+   },
+   {
+    "name": "encoder.block.10.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.1744930094952619,
+    "output_error": 0.001967364636794343,
+    "output_error_rtn": 0.00983707354133659
+   },
+   {
+    "name": "encoder.block.10.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17076066872685355,
+    "output_error": 0.002450776809360721,
+    "output_error_rtn": 0.012318605535908933
+   },
+   {
+    "name": "encoder.block.10.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.2390123359126563,
+    "output_error": 0.0009469123271770579,
+    "output_error_rtn": 0.005130893117750246
+   },
+   {
+    "name": "encoder.block.11.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1868738273227956,
+    "output_error": 0.0014495800070106048,
+    "output_error_rtn": 0.00747117996021998
+   },
+   {
+    "name": "encoder.block.11.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19245412321802272,
+    "output_error": 0.00279465172508744,
+    "output_error_rtn": 0.014555573218983427
+   },
+   {
+    "name": "encoder.block.11.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17146015013263644,
+    "output_error": 0.0014612862896356178,
+    "output_error_rtn": 0.007629363849919076
+   },
+   {
+    "name": "encoder.block.11.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.16747495764548026,
+    "output_error": 0.0041567544377195615,
+    "output_error_rtn": 0.01277399568138971
+   },
+   {
+    "name": "encoder.block.11.layer.1.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17511470826899259,
+    "output_error": 0.0016437895123438896,
+    "output_error_rtn": 0.011963192305875931
+   },
+   {
+    "name": "encoder.block.11.layer.1.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17138523372430753,
+    "output_error": 0.0014829409792851398,
+    "output_error_rtn": 0.010637545923210298
+   },
+   {
+    "name": "encoder.block.11.layer.1.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.2164283256804898,
+    "output_error": 0.001188005974983834,
+    "output_error_rtn": 0.006275600416094586
+   },
+   {
+    "name": "decoder.block.0.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1772800042510074,
+    "output_error": 7.572829105802712e-05,
+    "output_error_rtn": 0.003988873432628749
+   },
+   {
+    "name": "decoder.block.0.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18137793770643956,
+    "output_error": 9.103601044052746e-05,
+    "output_error_rtn": 0.0043509016771432485
+   },
+   {
+    "name": "decoder.block.0.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17565285271232664,
+    "output_error": 6.848774658903933e-05,
+    "output_error_rtn": 0.0036153557446531115
+   },
+   {
+    "name": "decoder.block.0.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.2127255071346951,
+    "output_error": 0.0004871497493583101,
+    "output_error_rtn": 0.002942143087576621
+   },
+   {
+    "name": "decoder.block.0.layer.1.EncDecAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18834996613403135,
+    "output_error": 0.00025602877956292934,
+    "output_error_rtn": 0.005928886569129304
+   },
+   {
+    "name": "decoder.block.0.layer.1.EncDecAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17641574382995687,
+    "output_error": 0.0021558465365737176,
+    "output_error_rtn": 0.012570014108851578
+   },
+   {
+    "name": "decoder.block.0.layer.1.EncDecAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.16994927820383476,
+    "output_error": 0.0033211893240474707,
+    "output_error_rtn": 0.019234004828883232
+   },
+   {
+    "name": "decoder.block.0.layer.1.EncDecAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.16649221877018544,
+    "output_error": 0.0005723255704843836,
+    "output_error_rtn": 0.003290259122992024
+   },
+   {
+    "name": "decoder.block.0.layer.2.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.1784045796438883,
+    "output_error": 0.00026042309725128035,
+    "output_error_rtn": 0.005025382058854876
+   },
+   {
+    "name": "decoder.block.0.layer.2.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17939733571736344,
+    "output_error": 0.0003061996937685097,
+    "output_error_rtn": 0.005884649748353973
+   },
+   {
+    "name": "decoder.block.0.layer.2.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.21070519736649096,
+    "output_error": 0.001104457093094879,
+    "output_error_rtn": 0.008321033524099531
+   },
+   {
+    "name": "decoder.block.1.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.20483851728726207,
+    "output_error": 0.0015888439930960723,
+    "output_error_rtn": 0.010467810766178398
+   },
+   {
+    "name": "decoder.block.1.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19630643664269354,
+    "output_error": 0.0020176119010792987,
+    "output_error_rtn": 0.013224455692551308
+   },
+   {
+    "name": "decoder.block.1.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18535478629395297,
+    "output_error": 0.0011960186470332825,
+    "output_error_rtn": 0.007861811387315176
+   },
+   {
+    "name": "decoder.block.1.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.18329835787731105,
+    "output_error": 0.0017966460349480614,
+    "output_error_rtn": 0.005420106236984183
+   },
+   {
+    "name": "decoder.block.1.layer.1.EncDecAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18922720939425083,
+    "output_error": 0.001031166198595345,
+    "output_error_rtn": 0.007019910203907957
+   },
+   {
+    "name": "decoder.block.1.layer.1.EncDecAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1761140002017433,
+    "output_error": 0.0014583837638374418,
+    "output_error_rtn": 0.008579533862662952
+   },
+   {
+    "name": "decoder.block.1.layer.1.EncDecAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17097465839953238,
+    "output_error": 0.0025399987403012412,
+    "output_error_rtn": 0.014600574589131212
+   },
+   {
+    "name": "decoder.block.1.layer.1.EncDecAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.15558230069950266,
+    "output_error": 0.0010622230322451054,
+    "output_error_rtn": 0.003951457268217595
+   },
+   {
+    "name": "decoder.block.1.layer.2.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17700715919964666,
+    "output_error": 0.0016474953327278933,
+    "output_error_rtn": 0.009182778970824226
+   },
+   {
+    "name": "decoder.block.1.layer.2.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.17801342233269957,
+    "output_error": 0.0020975165305705586,
+    "output_error_rtn": 0.011682291556685242
+   },
+   {
+    "name": "decoder.block.1.layer.2.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.19870382397586522,
+    "output_error": 0.004677264963789075,
+    "output_error_rtn": 0.015608463939821845
+   },
+   {
+    "name": "decoder.block.2.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17661585721915982,
+    "output_error": 0.0018991350042634146,
+    "output_error_rtn": 0.008485288255589744
+   },
+   {
+    "name": "decoder.block.2.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17675465669894094,
+    "output_error": 0.0026374208849269413,
+    "output_error_rtn": 0.011716212380436849
+   },
+   {
+    "name": "decoder.block.2.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1746906444063585,
+    "output_error": 0.00297789274682244,
+    "output_error_rtn": 0.012503277770294786
+   },
+   {
+    "name": "decoder.block.2.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.20186739570118828,
+    "output_error": 0.004647253525862868,
+    "output_error_rtn": 0.012204763731270399
+   },
+   {
+    "name": "decoder.block.2.layer.1.EncDecAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.19934122600272403,
+    "output_error": 0.0015646422046723103,
+    "output_error_rtn": 0.00745439380367298
+   },
+   {
+    "name": "decoder.block.2.layer.1.EncDecAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.17528662344626267,
+    "output_error": 0.0012827637080466757,
+    "output_error_rtn": 0.007545311558051753
+   },
+   {
+    "name": "decoder.block.2.layer.1.EncDecAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1720545079735669,
+    "output_error": 0.002653287758302477,
+    "output_error_rtn": 0.015523773290876512
+   },
+   {
+    "name": "decoder.block.2.layer.1.EncDecAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.17141679043138883,
+    "output_error": 0.001593581670977464,
+    "output_error_rtn": 0.00647907903026228
+   },
+   {
+    "name": "decoder.block.2.layer.2.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.1697121939152065,
+    "output_error": 0.003128519484956539,
+    "output_error_rtn": 0.013158420822238805
+   },
+   {
+    "name": "decoder.block.2.layer.2.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.16968252076866508,
+    "output_error": 0.0042635394874476805,
+    "output_error_rtn": 0.017926375954408574
+   },
+   {
+    "name": "decoder.block.2.layer.2.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.19271440033503423,
+    "output_error": 0.0060976864651091575,
+    "output_error_rtn": 0.016741376545842675
+   },
+   {
+    "name": "decoder.block.3.layer.0.SelfAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18254752239214572,
+    "output_error": 0.0027736950933996813,
+    "output_error_rtn": 0.014347214469189606
+   },
+   {
+    "name": "decoder.block.3.layer.0.SelfAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18849605643607784,
+    "output_error": 0.004515161376947311,
+    "output_error_rtn": 0.025044351968048648
+   },
+   {
+    "name": "decoder.block.3.layer.0.SelfAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18237061005804076,
+    "output_error": 0.004881011444264863,
+    "output_error_rtn": 0.026569073312442827
+   },
+   {
+    "name": "decoder.block.3.layer.0.SelfAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.20032340946621632,
+    "output_error": 0.004036192908048082,
+    "output_error_rtn": 0.01273219757266487
+   },
+   {
+    "name": "decoder.block.3.layer.1.EncDecAttention.q",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1763212193411932,
+    "output_error": 0.001320466445423297,
+    "output_error_rtn": 0.006237629057624566
+   },
+   {
+    "name": "decoder.block.3.layer.1.EncDecAttention.k",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.18506766889494994,
+    "output_error": 0.0015649265423973702,
+    "output_error_rtn": 0.009251083767843605
+   },
+   {
+    "name": "decoder.block.3.layer.1.EncDecAttention.v",
+    "shape": [
+     384,
+     1472
+    ],
+    "bits": 4,
+    "grids": 384,
+    "weight_error": 0.1734288090796664,
+    "output_error": 0.002627419089641135,
+    "output_error_rtn": 0.014966744859466165
+   },
+   {
+    "name": "decoder.block.3.layer.1.EncDecAttention.o",
+    "shape": [
+     1472,
+     384
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.1558438826653429,
+    "output_error": 0.0023473093691970194,
+    "output_error_rtn": 0.007511646623159791
+   },
+   {
+    "name": "decoder.block.3.layer.2.DenseReluDense.wi_0",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.1703334892138404,
+    "output_error": 0.002468386998627908,
+    "output_error_rtn": 0.012469961721844404
+   },
+   {
+    "name": "decoder.block.3.layer.2.DenseReluDense.wi_1",
+    "shape": [
+     3584,
+     1472
+    ],
+    "bits": 4,
+    "grids": 3584,
+    "weight_error": 0.1694378837457352,
+    "output_error": 0.002484998668599713,
+    "output_error_rtn": 0.012656793875879169
+   },
+   {
+    "name": "decoder.block.3.layer.2.DenseReluDense.wo",
+    "shape": [
+     1472,
+     3584
+    ],
+    "bits": 4,
+    "grids": 1472,
+    "weight_error": 0.26551939972657046,
+    "output_error": 0.0008101574384352104,
+    "output_error_rtn": 0.003888577196131581
+   }
+  ],
+  "parameters": 299637760,
+  "quantized_parameters": 298450944,
+  "size_mb": 154.735616,
+  "fp32_size_mb": 1198.55104
+ },
+ "quantization_seconds": 209.96203923225403,
+ "generation_seconds": 1370.0595364570618,
+ "equal_to_published": 2420,
+ "device": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6",
+ "python": "3.13.16",
+ "code_sha256": {
+  "yobyt5/quantize.py": "5bd62ba55d3329242e8d6f117565b3f34f9c3beab6336f54da9e244e8819f903",
+  "yobyt5/generation.py": "6155d68ee2bf3b4d3ff9e6ab7bb64bed86f7e00275279c4b322c10b3b516cb54",
+  "yobyt5/data.py": "9ab88e8d47af97b6d2aee65d27e8ead2b9b7008426a494e41d2f693a542a0e48",
+  "yobyt5/metrics.py": "4aba817eb950a14fd6510a92b7714735f9975900a2b1da015f47c84cf0e24c50",
+  "scripts/quantize_eval.py": "77117b9a671d9a14e5d992db6f136b76038b13477afbe5f1ab9c0bbf127a4d15"
+ },
+ "finished_utc": "2026-11-10T13:40:08Z"
+}

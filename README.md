@@ -27,6 +27,19 @@ BTCR (Base-Text Corruption Rate) is the share of sentences whose output, with al
 
 `scripts/repair_yad.py` writes a copy of a YAD reference file with the underdot encoding corrected, for inspection or reuse.
 
+## Quantization
+
+Yo-ByT5 and mT5-base are quantized with round-to-nearest (RTN) at 8, 6, 4, 3 and 2 bits and with GPTQ at 4, 3 and 2 bits. The 3-bit and 2-bit GPTQ runs repeat over three calibration samples (`gptqN`, `gptqN-s1`, `gptqN-s2`). The vocabulary tables stay at full precision. Setting names are described in `yobyt5/quantize.py`.
+
+| Paper | Command | Written to |
+|---|---|---|
+| Quantized runs | `python scripts/quantize_eval.py --yad YAD --systems yo-byt5 mt5-base --settings fp32 rtn8 rtn6 rtn4 rtn3 rtn2 gptq4 gptq3 gptq3-s1 gptq3-s2 gptq2 gptq2-s1 gptq2-s2` | `outputs/quant/` |
+| Per-sentence counts | `python scripts/sentence_counts.py --yad YAD outputs/quant/*.greedy.jsonl` | `outputs/quant/*.counts.json` |
+| Quantization table, changes from fp32 with intervals | `python scripts/analyze_quant.py` | `results/quant/` |
+| Quantization and length figures | `python scripts/make_quant_figures.py` | `figures/quantization-curves.pdf`, `figures/fidelity-by-length.pdf` |
+
+The quantization runs need a GPU and `pip install -e ".[generate]"`. The tests run with `PYTHONPATH=. python tests/test_quantize.py`.
+
 ## Generating outputs
 
 ```bash
